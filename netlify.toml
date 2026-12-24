@@ -1,2 +1,4 @@
+# Plain HTML site: publish the repository root as it is, with nothing to build.
 [build]
-  functions = "functions"
+  command = "echo 'Static site: nothing to build'"
+  publish = "."
