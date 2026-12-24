@@ -1,5 +1,7 @@
 # Working on this site
 
+> **Retired.** The website now lives in [kyliansavary.github.io](https://github.com/kyliansavary/kyliansavary.github.io). Make all edits there.
+
 - This repository (`tranquil-melomakarona-91f8dd`) is the only source for the website, and Netlify publishes its `main` branch. The older `savary-lesson-plans` repository is retired. Start from the latest `main`; never rebuild from a live Netlify site or an old zip.
 - The site is published at tranquil-melomakarona-91f8dd.netlify.app. Ignore savary-flight-training.netlify.app.
 - Slide numbers from the owner mean the numbers shown in the deck's page counter.
