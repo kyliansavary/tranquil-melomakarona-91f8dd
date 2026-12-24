@@ -277,7 +277,7 @@ init(el,k){const c=$('#enrc',el),g=c.getContext('2d');c.width=1920;c.height=1080
     g.restore()})},
 notes:`Open with the idea for the whole lesson: an IFR flight runs on a stack of rules and publications, and a CFII has to be able to teach where each one comes from. The PTS objective for Task C asks for four things about each of eight elements: purpose, general content, availability and method of revision.
 The background is a stylized low en route chart: black Victor airways, blue T-routes, compulsory (solid) and non-compulsory (open) reporting points, and blue versus brown airport symbols. We'll decode the real symbols later.
-The eight tabs on the right are the eight PTS elements, in PTS order. They become the summary matrix at the end.`});
+The eight tabs on the right are the eight PTS elements, in PTS order. The lesson follows them.`});
 
 /* ===== objective matrix data (used by the summary slide) ===== */
 const EL8=[['1','14 CFR parts 61, 71, 91, 95, 97','cfr'],['2','Instrument Flying Handbook','ifh'],['3','Aeronautical Information Manual','aim'],['4','Practical Test Standards','pts'],['5','Chart Supplement','cs'],['6','SIDs and STARs','dp'],['7','En route charts','enr'],['8','Instrument approach procedure charts','iap']];
@@ -1112,5 +1112,7 @@ html:()=>`<div style="flex:1;display:flex;flex-direction:column;justify-content:
  <h1 class="t in" style="font-size:150px;margin:0;line-height:.9">Questions<span class="c">?</span></h1></div>`,
 notes:`Close with thanks and the reference list on screen.`});
 
+/* slides removed from the lesson, by original slide number of 40 */
+[10, 17, 22, 35, 36, 37, 38, 39].sort((a,b)=>b-a).forEach(n=>S.splice(n-1,1));
 DECK.start();
 }
